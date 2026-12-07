@@ -1,11 +1,11 @@
 cask "weft" do
-  version "0.1.3"
-  sha256 "1af7657e99c2582f4e4c992f1fb2119fae9f58d98bd0b066aacecb5f76c4e9f7"
+  version "0.2.0"
+  sha256 "f36881f78b5dcec0f5cb141471f2957e7503f8f0a5b0f3948c70405d228625d1"
 
   url "https://github.com/lukad/weft/releases/download/v#{version}/Weft-#{version}-macos-arm64.dmg"
   name "Weft"
   desc "Fast, friendly waveform viewer"
-  homepage "https://github.com/lukad/weft"
+  homepage "https://weft.fnord.tech/"
 
   livecheck do
     url :url
