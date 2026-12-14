@@ -1,6 +1,6 @@
 cask "weft" do
-  version "0.4.1"
-  sha256 "e31514fb17be13c84c3d14d1ed468163f9ec7b7430adb85d79e303b9ea0666a1"
+  version "0.5.0"
+  sha256 "80e576aeed1aa605dc572fd4781cf173f759ea0a4868c5dce1797bd41403ff9b"
 
   url "https://github.com/lukad/weft/releases/download/v#{version}/Weft-#{version}-macos-arm64.dmg"
   name "Weft"
